@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "author": "BattleGhost",
   "totals": {
-    "allTime": 79746,
-    "month": 7885,
-    "likes": 10
+    "allTime": 79760,
+    "month": 7821,
+    "likes": 11
   },
   "models": [
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
-      "downloads": 7319,
-      "allTime": 74562,
+      "downloads": 7254,
+      "allTime": 74572,
       "likes": 9,
       "pipeline": "text-generation",
       "library": "llama.cpp",
@@ -38,7 +38,7 @@
       "id": "BattleGhost/MiMo-V2.6-Flash-RL-UNCENSORED-IQ2S-Down-GGUF",
       "name": "MiMo-V2.6-Flash-RL-UNCENSORED-IQ2S-Down-GGUF",
       "downloads": 274,
-      "allTime": 3621,
+      "allTime": 3622,
       "likes": 1,
       "pipeline": "",
       "library": "",
@@ -65,8 +65,8 @@
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
-      "downloads": 253,
-      "allTime": 1483,
+      "downloads": 255,
+      "allTime": 1486,
       "likes": 0,
       "pipeline": "text-generation",
       "library": "llama.cpp",
@@ -91,7 +91,7 @@
     {
       "id": "BattleGhost/anime-quartet-preference-ranker",
       "name": "anime-quartet-preference-ranker",
-      "downloads": 39,
+      "downloads": 38,
       "allTime": 80,
       "likes": 0,
       "pipeline": "image-classification",
@@ -112,6 +112,41 @@
         "region:us"
       ],
       "updated": "2026-10-29"
+    },
+    {
+      "id": "BattleGhost/Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
+      "name": "Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
+      "downloads": 0,
+      "allTime": 0,
+      "likes": 1,
+      "pipeline": "image-text-to-text",
+      "library": "gguf",
+      "tags": [
+        "gguf",
+        "qwen4",
+        "qwen4exp",
+        "moe",
+        "uncensored",
+        "abliterated",
+        "mixed-precision",
+        "imatrix",
+        "16gb-vram",
+        "engram",
+        "llama-cpp",
+        "image-text-to-text",
+        "en",
+        "zh",
+        "ru",
+        "uk",
+        "multilingual",
+        "base_model:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "base_model:quantized:OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ],
+      "updated": "2026-12-06"
     }
   ]
 }
