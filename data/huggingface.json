@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "author": "BattleGhost",
   "totals": {
-    "allTime": 79760,
-    "month": 7821,
+    "allTime": 81446,
+    "month": 9433,
     "likes": 11
   },
   "models": [
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
-      "downloads": 7254,
-      "allTime": 74572,
+      "downloads": 7501,
+      "allTime": 74892,
       "likes": 9,
       "pipeline": "text-generation",
       "library": "llama.cpp",
@@ -37,8 +37,8 @@
     {
       "id": "BattleGhost/MiMo-V2.6-Flash-RL-UNCENSORED-IQ2S-Down-GGUF",
       "name": "MiMo-V2.6-Flash-RL-UNCENSORED-IQ2S-Down-GGUF",
-      "downloads": 274,
-      "allTime": 3622,
+      "downloads": 277,
+      "allTime": 3625,
       "likes": 1,
       "pipeline": "",
       "library": "",
@@ -65,8 +65,8 @@
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
-      "downloads": 255,
-      "allTime": 1486,
+      "downloads": 256,
+      "allTime": 1487,
       "likes": 0,
       "pipeline": "text-generation",
       "library": "llama.cpp",
@@ -89,35 +89,10 @@
       "updated": "2026-08-30"
     },
     {
-      "id": "BattleGhost/anime-quartet-preference-ranker",
-      "name": "anime-quartet-preference-ranker",
-      "downloads": 38,
-      "allTime": 80,
-      "likes": 0,
-      "pipeline": "image-classification",
-      "library": "pytorch",
-      "tags": [
-        "pytorch",
-        "safetensors",
-        "anime_quartet_preference_ranker",
-        "anime",
-        "image-ranking",
-        "preference-learning",
-        "pairwise-ranking",
-        "aesthetics",
-        "artifact-detection",
-        "image-classification",
-        "dataset:wj-inf/MagicData340k",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "updated": "2026-10-29"
-    },
-    {
       "id": "BattleGhost/Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
       "name": "Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
-      "downloads": 0,
-      "allTime": 0,
+      "downloads": 1360,
+      "allTime": 1360,
       "likes": 1,
       "pipeline": "image-text-to-text",
       "library": "gguf",
@@ -147,6 +122,31 @@
         "conversational"
       ],
       "updated": "2026-12-06"
+    },
+    {
+      "id": "BattleGhost/anime-quartet-preference-ranker",
+      "name": "anime-quartet-preference-ranker",
+      "downloads": 39,
+      "allTime": 82,
+      "likes": 0,
+      "pipeline": "image-classification",
+      "library": "pytorch",
+      "tags": [
+        "pytorch",
+        "safetensors",
+        "anime_quartet_preference_ranker",
+        "anime",
+        "image-ranking",
+        "preference-learning",
+        "pairwise-ranking",
+        "aesthetics",
+        "artifact-detection",
+        "image-classification",
+        "dataset:wj-inf/MagicData340k",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "updated": "2026-10-29"
     }
   ]
 }
