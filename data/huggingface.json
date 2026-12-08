@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "author": "BattleGhost",
   "totals": {
-    "allTime": 81446,
-    "month": 9433,
+    "allTime": 81699,
+    "month": 9507,
     "likes": 11
   },
   "models": [
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
-      "downloads": 7501,
-      "allTime": 74892,
+      "downloads": 7393,
+      "allTime": 74925,
       "likes": 9,
       "pipeline": "text-generation",
       "library": "llama.cpp",
@@ -37,8 +37,8 @@
     {
       "id": "BattleGhost/MiMo-V2.6-Flash-RL-UNCENSORED-IQ2S-Down-GGUF",
       "name": "MiMo-V2.6-Flash-RL-UNCENSORED-IQ2S-Down-GGUF",
-      "downloads": 277,
-      "allTime": 3625,
+      "downloads": 247,
+      "allTime": 3629,
       "likes": 1,
       "pipeline": "",
       "library": "",
@@ -63,36 +63,10 @@
       "updated": "2026-10-20"
     },
     {
-      "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
-      "name": "Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
-      "downloads": 256,
-      "allTime": 1487,
-      "likes": 0,
-      "pipeline": "text-generation",
-      "library": "llama.cpp",
-      "tags": [
-        "llama.cpp",
-        "gguf",
-        "qwen",
-        "qwen4_exp",
-        "bf16",
-        "uncensored",
-        "abliterated",
-        "text-generation",
-        "base_model:dealignai/Qwen3.8-Flash-Next-UNCENSORED-FP8",
-        "base_model:quantized:dealignai/Qwen3.8-Flash-Next-UNCENSORED-FP8",
-        "license:other",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "updated": "2026-08-30"
-    },
-    {
       "id": "BattleGhost/Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
       "name": "Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
-      "downloads": 1360,
-      "allTime": 1360,
+      "downloads": 1573,
+      "allTime": 1573,
       "likes": 1,
       "pipeline": "image-text-to-text",
       "library": "gguf",
@@ -124,10 +98,36 @@
       "updated": "2026-12-06"
     },
     {
+      "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
+      "name": "Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
+      "downloads": 255,
+      "allTime": 1489,
+      "likes": 0,
+      "pipeline": "text-generation",
+      "library": "llama.cpp",
+      "tags": [
+        "llama.cpp",
+        "gguf",
+        "qwen",
+        "qwen4_exp",
+        "bf16",
+        "uncensored",
+        "abliterated",
+        "text-generation",
+        "base_model:dealignai/Qwen3.8-Flash-Next-UNCENSORED-FP8",
+        "base_model:quantized:dealignai/Qwen3.8-Flash-Next-UNCENSORED-FP8",
+        "license:other",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ],
+      "updated": "2026-08-30"
+    },
+    {
       "id": "BattleGhost/anime-quartet-preference-ranker",
       "name": "anime-quartet-preference-ranker",
       "downloads": 39,
-      "allTime": 82,
+      "allTime": 83,
       "likes": 0,
       "pipeline": "image-classification",
       "library": "pytorch",
