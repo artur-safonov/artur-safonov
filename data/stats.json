@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "login": "artur-safonov",
   "totals": {
-    "commits": 1201,
-    "pullRequests": 136,
+    "commits": 1296,
+    "pullRequests": 144,
     "issues": 11,
-    "contributions": 1481,
-    "ownRepos": 79,
+    "contributions": 1585,
+    "ownRepos": 80,
     "contributedTo": 14,
-    "yearContributions": 1089
+    "yearContributions": 1193
   },
   "perYear": {
     "2017": 13,
@@ -20,23 +20,23 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 1089
+    "2026": 1193
   },
   "languages": [
     {
+      "name": "HTML",
+      "size": 36644768,
+      "color": "#e34c26"
+    },
+    {
       "name": "JavaScript",
-      "size": 10512132,
+      "size": 10595837,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "size": 6166226,
+      "size": 6254362,
       "color": "#3572A5"
-    },
-    {
-      "name": "HTML",
-      "size": 1949859,
-      "color": "#e34c26"
     },
     {
       "name": "TypeScript",
@@ -55,7 +55,7 @@
     },
     {
       "name": "CSS",
-      "size": 367185,
+      "size": 383196,
       "color": "#663399"
     },
     {
@@ -64,14 +64,14 @@
       "color": "#7355dd"
     },
     {
+      "name": "PowerShell",
+      "size": 203360,
+      "color": "#012456"
+    },
+    {
       "name": "Liquid",
       "size": 201574,
       "color": "#67b8de"
-    },
-    {
-      "name": "PowerShell",
-      "size": 188651,
-      "color": "#012456"
     },
     {
       "name": "Shell",
