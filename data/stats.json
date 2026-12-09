@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "login": "artur-safonov",
   "totals": {
-    "commits": 1296,
-    "pullRequests": 144,
+    "commits": 1383,
+    "pullRequests": 159,
     "issues": 11,
-    "contributions": 1585,
+    "contributions": 1687,
     "ownRepos": 80,
     "contributedTo": 14,
-    "yearContributions": 1193
+    "yearContributions": 1295
   },
   "perYear": {
     "2017": 13,
@@ -20,22 +20,22 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 1193
+    "2026": 1295
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 36644768,
+      "size": 47448623,
       "color": "#e34c26"
     },
     {
       "name": "JavaScript",
-      "size": 10595837,
+      "size": 10606862,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "size": 6254362,
+      "size": 6338957,
       "color": "#3572A5"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "name": "PowerShell",
-      "size": 203360,
+      "size": 205037,
       "color": "#012456"
     },
     {
