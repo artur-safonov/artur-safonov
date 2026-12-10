@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "login": "artur-safonov",
   "totals": {
-    "commits": 1383,
-    "pullRequests": 159,
+    "commits": 1394,
+    "pullRequests": 164,
     "issues": 11,
-    "contributions": 1687,
+    "contributions": 1703,
     "ownRepos": 80,
     "contributedTo": 14,
-    "yearContributions": 1295
+    "yearContributions": 1311
   },
   "perYear": {
     "2017": 13,
@@ -20,12 +20,12 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 1295
+    "2026": 1311
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 47448623,
+      "size": 48120019,
       "color": "#e34c26"
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "name": "Python",
-      "size": 6338957,
+      "size": 6341973,
       "color": "#3572A5"
     },
     {
@@ -59,6 +59,11 @@
       "color": "#663399"
     },
     {
+      "name": "Liquid",
+      "size": 207913,
+      "color": "#67b8de"
+    },
+    {
       "name": "C#",
       "size": 207895,
       "color": "#7355dd"
@@ -67,11 +72,6 @@
       "name": "PowerShell",
       "size": 205037,
       "color": "#012456"
-    },
-    {
-      "name": "Liquid",
-      "size": 201574,
-      "color": "#67b8de"
     },
     {
       "name": "Shell",
