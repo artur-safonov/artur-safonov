@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "login": "artur-safonov",
   "totals": {
-    "commits": 1437,
-    "pullRequests": 176,
+    "commits": 1460,
+    "pullRequests": 178,
     "issues": 11,
-    "contributions": 1760,
+    "contributions": 1785,
     "ownRepos": 82,
     "contributedTo": 14,
-    "yearContributions": 1368
+    "yearContributions": 1393
   },
   "perYear": {
     "2017": 13,
@@ -20,22 +20,22 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 1368
+    "2026": 1393
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 48268105,
+      "size": 48858207,
       "color": "#e34c26"
     },
     {
       "name": "JavaScript",
-      "size": 10724926,
+      "size": 11052695,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "size": 7104162,
+      "size": 7753722,
       "color": "#3572A5"
     },
     {
@@ -55,7 +55,7 @@
     },
     {
       "name": "CSS",
-      "size": 383196,
+      "size": 439931,
       "color": "#663399"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "name": "Shell",
-      "size": 123995,
+      "size": 125589,
       "color": "#89e051"
     },
     {
@@ -84,14 +84,14 @@
       "color": "#f34b7d"
     },
     {
+      "name": "PHP",
+      "size": 20716,
+      "color": "#4F5D95"
+    },
+    {
       "name": "QML",
       "size": 16369,
       "color": "#44a51c"
-    },
-    {
-      "name": "PHP",
-      "size": 9808,
-      "color": "#4F5D95"
     },
     {
       "name": "C",
