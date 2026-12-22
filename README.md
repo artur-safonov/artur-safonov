@@ -66,15 +66,15 @@ Codex is the harness; models and tools do the work. A numerical view of my agent
 ### 📌 Pinned
 
 <p align="center">
+  <a href="https://github.com/artur-safonov/web-router-mcp"><img src="./assets/pin-web-router-mcp.svg" alt="web-router-mcp" width="49%" /></a>
   <a href="https://github.com/artur-safonov/routine-controller-enclosure"><img src="./assets/pin-routine-controller-enclosure.svg" alt="routine-controller-enclosure" width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/artur-safonov/routine-spotify-bridge"><img src="./assets/pin-routine-spotify-bridge.svg" alt="routine-spotify-bridge" width="49%" /></a>
-</p>
-<p align="center">
   <a href="https://github.com/artur-safonov/ESPHome-Guition-ESP32-S3-4848S040"><img src="./assets/pin-ESPHome-Guition-ESP32-S3-4848S040.svg" alt="ESPHome-Guition-ESP32-S3-4848S040" width="49%" /></a>
-  <a href="https://github.com/artur-safonov/govee-music-bridge"><img src="./assets/pin-govee-music-bridge.svg" alt="govee-music-bridge" width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/artur-safonov/yeelight-bridge-server"><img src="./assets/pin-yeelight-bridge-server.svg" alt="yeelight-bridge-server" width="49%" /></a>
+  <a href="https://github.com/artur-safonov/govee-music-bridge"><img src="./assets/pin-govee-music-bridge.svg" alt="govee-music-bridge" width="49%" /></a>
   <a href="https://github.com/artur-safonov/yeelight-bridge"><img src="./assets/pin-yeelight-bridge.svg" alt="yeelight-bridge" width="49%" /></a>
 </p>
 
