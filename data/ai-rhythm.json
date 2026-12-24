@@ -2,12 +2,12 @@
   "version": 1,
   "start": "2026-11-25",
   "end": "2026-12-24",
-  "usageTimestamp": "2026-12-23T23:08:55.654315+00:00",
+  "usageTimestamp": "2026-12-24T10:19:57.971179+00:00",
   "usageOk": true,
   "totals": {
-    "input": 14024991667,
-    "output": 57684853,
-    "calls": 93175
+    "input": 14042034874,
+    "output": 57805991,
+    "calls": 93282
   },
   "activeDays": 29,
   "calendar": [
@@ -949,23 +949,23 @@
     },
     {
       "day": "2026-12-24",
-      "calls": 391
+      "calls": 498
     }
   ],
   "quotas": {
     "Codex": {
-      "used": 99,
-      "timestamp": "2026-12-23T23:08:53.848+00:00",
+      "used": 100,
+      "timestamp": "2026-12-24T10:17:00.357+00:00",
       "ok": false
     },
     "Claude": {
-      "used": 29,
-      "timestamp": "2026-12-23T23:08:54.157+00:00",
+      "used": 31,
+      "timestamp": "2026-12-24T10:19:52.335+00:00",
       "ok": false
     },
     "Grok": {
       "used": 100,
-      "timestamp": "2026-12-24T02:37:02.286981+00:00",
+      "timestamp": "2026-12-24T10:20:08.973159+00:00",
       "ok": true
     }
   }
