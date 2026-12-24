@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "login": "artur-safonov",
   "totals": {
-    "commits": 1617,
-    "pullRequests": 194,
+    "commits": 1686,
+    "pullRequests": 195,
     "issues": 11,
-    "contributions": 1961,
-    "ownRepos": 85,
+    "contributions": 2035,
+    "ownRepos": 89,
     "contributedTo": 14,
-    "yearContributions": 1569
+    "yearContributions": 1643
   },
   "perYear": {
     "2017": 13,
@@ -20,33 +20,38 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 1569
+    "2026": 1643
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 97231424,
+      "size": 110652959,
       "color": "#e34c26"
     },
     {
-      "name": "JavaScript",
-      "size": 12711737,
-      "color": "#f1e05a"
-    },
-    {
       "name": "Python",
-      "size": 10389174,
+      "size": 18525401,
       "color": "#3572A5"
     },
     {
+      "name": "JavaScript",
+      "size": 13700470,
+      "color": "#f1e05a"
+    },
+    {
       "name": "PostScript",
-      "size": 3581958,
+      "size": 6706925,
       "color": "#da291c"
     },
     {
       "name": "TypeScript",
-      "size": 1109963,
+      "size": 3250302,
       "color": "#3178c6"
+    },
+    {
+      "name": "CSS",
+      "size": 678616,
+      "color": "#663399"
     },
     {
       "name": "Java",
@@ -59,13 +64,8 @@
       "color": "#3D6117"
     },
     {
-      "name": "CSS",
-      "size": 599957,
-      "color": "#663399"
-    },
-    {
       "name": "PowerShell",
-      "size": 224351,
+      "size": 250799,
       "color": "#012456"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "name": "Shell",
-      "size": 125083,
+      "size": 178619,
       "color": "#89e051"
     },
     {
@@ -104,6 +104,11 @@
       "color": "#44a51c"
     },
     {
+      "name": "Jupyter Notebook",
+      "size": 16101,
+      "color": "#DA5B0B"
+    },
+    {
       "name": "C",
       "size": 7763,
       "color": "#555555"
@@ -125,8 +130,13 @@
     },
     {
       "name": "Batchfile",
-      "size": 784,
+      "size": 850,
       "color": "#C1F12E"
+    },
+    {
+      "name": "VBScript",
+      "size": 436,
+      "color": "#15dcdc"
     },
     {
       "name": "Standard ML",
