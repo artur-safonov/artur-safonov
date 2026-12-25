@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "author": "BattleGhost",
   "totals": {
-    "allTime": 104804,
-    "month": 28456,
+    "allTime": 104842,
+    "month": 28386,
     "likes": 10
   },
   "models": [
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
-      "downloads": 11675,
-      "allTime": 83120,
+      "downloads": 11604,
+      "allTime": 83155,
       "likes": 8,
       "pipeline": "text-generation",
       "library": "llama.cpp",
@@ -100,8 +100,8 @@
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
-      "downloads": 279,
-      "allTime": 1607,
+      "downloads": 280,
+      "allTime": 1610,
       "likes": 0,
       "pipeline": "text-generation",
       "library": "llama.cpp",
