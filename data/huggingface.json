@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "author": "BattleGhost",
   "totals": {
-    "allTime": 104842,
-    "month": 28386,
+    "allTime": 105851,
+    "month": 29302,
     "likes": 10
   },
   "models": [
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-IQ2_XXS-GGUF",
-      "downloads": 11604,
-      "allTime": 83155,
+      "downloads": 11539,
+      "allTime": 83179,
       "likes": 8,
       "pipeline": "text-generation",
       "library": "llama.cpp",
@@ -37,8 +37,8 @@
     {
       "id": "BattleGhost/Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
       "name": "Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
-      "downloads": 15457,
-      "allTime": 15457,
+      "downloads": 16409,
+      "allTime": 16409,
       "likes": 1,
       "pipeline": "image-text-to-text",
       "library": "gguf",
@@ -72,8 +72,8 @@
     {
       "id": "BattleGhost/MiMo-V2.6-Flash-RL-UNCENSORED-IQ2S-Down-GGUF",
       "name": "MiMo-V2.6-Flash-RL-UNCENSORED-IQ2S-Down-GGUF",
-      "downloads": 1008,
-      "allTime": 4524,
+      "downloads": 1032,
+      "allTime": 4549,
       "likes": 1,
       "pipeline": "",
       "library": "",
@@ -100,8 +100,8 @@
     {
       "id": "BattleGhost/Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
       "name": "Qwen3.8-Flash-Next-UNCENSORED-BF16-GGUF",
-      "downloads": 280,
-      "allTime": 1610,
+      "downloads": 283,
+      "allTime": 1615,
       "likes": 0,
       "pipeline": "text-generation",
       "library": "llama.cpp",
@@ -126,8 +126,8 @@
     {
       "id": "BattleGhost/anime-quartet-preference-ranker",
       "name": "anime-quartet-preference-ranker",
-      "downloads": 37,
-      "allTime": 96,
+      "downloads": 39,
+      "allTime": 99,
       "likes": 0,
       "pipeline": "image-classification",
       "library": "pytorch",
