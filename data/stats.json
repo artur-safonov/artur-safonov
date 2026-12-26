@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "login": "artur-safonov",
   "totals": {
-    "commits": 1784,
-    "pullRequests": 195,
-    "issues": 11,
-    "contributions": 2134,
+    "commits": 1845,
+    "pullRequests": 201,
+    "issues": 12,
+    "contributions": 2202,
     "ownRepos": 90,
     "contributedTo": 14,
-    "yearContributions": 1742
+    "yearContributions": 1810
   },
   "perYear": {
     "2017": 13,
@@ -20,22 +20,22 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 1742
+    "2026": 1810
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 112421763,
+      "size": 112702536,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "size": 25438932,
+      "size": 25488219,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "size": 14110307,
+      "size": 14130712,
       "color": "#f1e05a"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "name": "CSS",
-      "size": 702002,
+      "size": 713894,
       "color": "#663399"
     },
     {
