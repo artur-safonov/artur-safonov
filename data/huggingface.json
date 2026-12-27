@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "author": "BattleGhost",
   "totals": {
-    "allTime": 105851,
-    "month": 29302,
+    "allTime": 108880,
+    "month": 32331,
     "likes": 10
   },
   "models": [
@@ -37,8 +37,8 @@
     {
       "id": "BattleGhost/Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
       "name": "Qwen4-35B-A3B-Uncensored-Smart-16GB-GGUF",
-      "downloads": 16409,
-      "allTime": 16409,
+      "downloads": 19438,
+      "allTime": 19438,
       "likes": 1,
       "pipeline": "image-text-to-text",
       "library": "gguf",
