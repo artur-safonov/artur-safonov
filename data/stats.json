@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "login": "artur-safonov",
   "totals": {
-    "commits": 2009,
+    "commits": 2070,
     "pullRequests": 205,
     "issues": 12,
-    "contributions": 2370,
+    "contributions": 2431,
     "ownRepos": 90,
     "contributedTo": 14,
-    "yearContributions": 1978
+    "yearContributions": 2039
   },
   "perYear": {
     "2017": 13,
@@ -20,22 +20,22 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 1978
+    "2026": 2039
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 113441567,
+      "size": 113758704,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "size": 25523637,
+      "size": 25545917,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "size": 14130712,
+      "size": 14183851,
       "color": "#f1e05a"
     },
     {
@@ -45,12 +45,12 @@
     },
     {
       "name": "TypeScript",
-      "size": 3251118,
+      "size": 3307493,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
-      "size": 713880,
+      "size": 756457,
       "color": "#663399"
     },
     {
@@ -122,11 +122,6 @@
       "name": "Dockerfile",
       "size": 6672,
       "color": "#384d54"
-    },
-    {
-      "name": "GDShader",
-      "size": 5145,
-      "color": "#478CBF"
     },
     {
       "name": "CMake",
