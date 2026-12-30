@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "login": "artur-safonov",
   "totals": {
-    "commits": 2070,
+    "commits": 2175,
     "pullRequests": 205,
     "issues": 12,
-    "contributions": 2431,
-    "ownRepos": 90,
+    "contributions": 2537,
+    "ownRepos": 91,
     "contributedTo": 14,
-    "yearContributions": 2039
+    "yearContributions": 2145
   },
   "perYear": {
     "2017": 13,
@@ -20,22 +20,22 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 2039
+    "2026": 2145
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 113758704,
+      "size": 115263916,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "size": 25545917,
+      "size": 27098518,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "size": 14183851,
+      "size": 14528169,
       "color": "#f1e05a"
     },
     {
@@ -45,12 +45,12 @@
     },
     {
       "name": "TypeScript",
-      "size": 3307493,
+      "size": 3382999,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
-      "size": 756457,
+      "size": 893582,
       "color": "#663399"
     },
     {
@@ -79,8 +79,13 @@
       "color": "#89e051"
     },
     {
+      "name": "C++",
+      "size": 209884,
+      "color": "#f34b7d"
+    },
+    {
       "name": "C#",
-      "size": 221055,
+      "size": 207895,
       "color": "#7355dd"
     },
     {
@@ -89,19 +94,14 @@
       "color": "#a52a22"
     },
     {
-      "name": "C++",
-      "size": 108878,
-      "color": "#f34b7d"
+      "name": "PHP",
+      "size": 144410,
+      "color": "#4F5D95"
     },
     {
       "name": "GDScript",
       "size": 61352,
       "color": "#355570"
-    },
-    {
-      "name": "PHP",
-      "size": 21849,
-      "color": "#4F5D95"
     },
     {
       "name": "QML",
