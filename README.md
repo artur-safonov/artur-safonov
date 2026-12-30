@@ -14,6 +14,14 @@
   <a href="https://huggingface.co/BattleGhost"><img src="https://img.shields.io/badge/Hugging_Face-BattleGhost-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black&labelColor=1a1b27" alt="Hugging Face" /></a>
 </p>
 
+<p align="center">
+  <sub>AI subscriptions · monthly list prices</sub><br/>
+  <a href="https://chatgpt.com/"><img src="./assets/plans/chatgpt.svg" alt="ChatGPT Pro · $200/mo" /></a>
+  <a href="https://claude.ai/"><img src="./assets/plans/claude.svg" alt="Claude Max · $100/mo" /></a>
+  <a href="https://grok.com/"><img src="./assets/plans/grok.svg" alt="Grok · $8/mo" /></a>
+  <a href="https://one.google.com/about/google-ai-plans/"><img src="./assets/plans/google.svg" alt="Google AI Pro · $19.99/mo" /></a>
+</p>
+
 ### 🌐 Out in the world
 
 Small storefronts and useful tools, each with a place on the web.
@@ -35,7 +43,7 @@ Small storefronts and useful tools, each with a place on the web.
 | | Direction | What it looks like |
 |:-:|---|---|
 | 🧠 | **AI agents & LLM tooling** | Agents that run real workflows end to end: MCP tools, Codex / Claude automations, browser control |
-| 🏠 | **Smart home & IoT** | <b>Home Assistant</b> as the brain of the house: custom voice assistant with its own wake word, daily routine tracking and reminders, TV &amp; Sonos media scenes, local DNS with AdGuard<br/>Plus a Yeelight ↔ SignalRGB bridge that syncs room lights with the PC |
+| 🏠 | **Smart home & IoT** | <b>Home Assistant</b> as the brain of the house: custom voice assistant with its own wake word, daily routine tracking and reminders, TV &amp; Sonos media scenes, local DNS with AdGuard<br/>Plus a [Yeelight ↔ SignalRGB bridge](https://github.com/artur-safonov/yeelight-bridge) that syncs room lights with the PC |
 | 🛒 | **E-commerce automation** | Marketplace integrations, XML product feeds, price parity, payments, Shopify stores |
 | 🎨 | **Generative AI pipelines** | ComfyUI workflows, LoRA training, vision models that rank and filter outputs, AI video |
 | ⚙️ | **Backend & serverless** | Spring and Node.js services, AWS Lambda functions, payment webhooks |
@@ -66,16 +74,16 @@ Codex is the harness; models and tools do the work. A numerical view of my agent
 ### 📌 Pinned
 
 <p align="center">
+  <a href="https://github.com/artur-safonov/skydive-mcp"><img src="./assets/pin-skydive-mcp.svg" alt="Skydive MCP for Windows · Run desktop tasks and verify the results" width="49%" /></a>
   <a href="https://github.com/artur-safonov/web-router-mcp"><img src="./assets/pin-web-router-mcp.svg" alt="web-router-mcp" width="49%" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/artur-safonov/routine-controller-enclosure"><img src="./assets/pin-routine-controller-enclosure.svg" alt="routine-controller-enclosure" width="49%" /></a>
-</p>
-<p align="center">
   <a href="https://github.com/artur-safonov/routine-spotify-bridge"><img src="./assets/pin-routine-spotify-bridge.svg" alt="routine-spotify-bridge" width="49%" /></a>
-  <a href="https://github.com/artur-safonov/ESPHome-Guition-ESP32-S3-4848S040"><img src="./assets/pin-ESPHome-Guition-ESP32-S3-4848S040.svg" alt="ESPHome-Guition-ESP32-S3-4848S040" width="49%" /></a>
 </p>
 <p align="center">
+  <a href="https://github.com/artur-safonov/ESPHome-Guition-ESP32-S3-4848S040"><img src="./assets/pin-ESPHome-Guition-ESP32-S3-4848S040.svg" alt="ESPHome-Guition-ESP32-S3-4848S040" width="49%" /></a>
   <a href="https://github.com/artur-safonov/govee-music-bridge"><img src="./assets/pin-govee-music-bridge.svg" alt="govee-music-bridge" width="49%" /></a>
-  <a href="https://github.com/artur-safonov/yeelight-bridge"><img src="./assets/pin-yeelight-bridge.svg" alt="yeelight-bridge" width="49%" /></a>
 </p>
 
 ### 🤗 Hugging Face

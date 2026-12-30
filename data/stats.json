@@ -146,6 +146,12 @@
   ],
   "pinned": [
     {
+      "name": "skydive-mcp",
+      "lang": "Python + C#",
+      "color": "#3572A5",
+      "desc": "Run Windows tasks through Skydive and verify the results in app controls or local files"
+    },
+    {
       "name": "web-router-mcp",
       "lang": "Python",
       "color": "#3572A5",
@@ -174,12 +180,6 @@
       "lang": "Python",
       "color": "#3572A5",
       "desc": "Home Assistant add-on keeping Govee H6076 lamps in beat-reactive music mode over Bluetooth LE"
-    },
-    {
-      "name": "yeelight-bridge",
-      "lang": "QML",
-      "color": "#44a51c",
-      "desc": "SignalRGB addon that syncs Yeelight smart bulbs with your PC RGB lighting"
     }
   ]
 }
