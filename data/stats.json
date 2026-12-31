@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "login": "artur-safonov",
   "totals": {
-    "commits": 2175,
+    "commits": 2370,
     "pullRequests": 205,
     "issues": 12,
-    "contributions": 2537,
-    "ownRepos": 91,
-    "contributedTo": 14,
-    "yearContributions": 2145
+    "contributions": 2732,
+    "ownRepos": 92,
+    "contributedTo": 15,
+    "yearContributions": 2340
   },
   "perYear": {
     "2017": 13,
@@ -20,22 +20,22 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 2145
+    "2026": 2340
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 115263916,
+      "size": 118091909,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "size": 27098518,
+      "size": 27972634,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "size": 14528169,
+      "size": 14692334,
       "color": "#f1e05a"
     },
     {
@@ -45,12 +45,12 @@
     },
     {
       "name": "TypeScript",
-      "size": 3382999,
+      "size": 3530966,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
-      "size": 893582,
+      "size": 994552,
       "color": "#663399"
     },
     {
@@ -65,8 +65,13 @@
     },
     {
       "name": "PowerShell",
-      "size": 333987,
+      "size": 319402,
       "color": "#012456"
+    },
+    {
+      "name": "C#",
+      "size": 307427,
+      "color": "#7355dd"
     },
     {
       "name": "Liquid",
@@ -74,8 +79,13 @@
       "color": "#67b8de"
     },
     {
+      "name": "PHP",
+      "size": 223167,
+      "color": "#4F5D95"
+    },
+    {
       "name": "Shell",
-      "size": 221432,
+      "size": 216467,
       "color": "#89e051"
     },
     {
@@ -84,24 +94,19 @@
       "color": "#f34b7d"
     },
     {
-      "name": "C#",
-      "size": 207895,
-      "color": "#7355dd"
-    },
-    {
       "name": "Jinja",
       "size": 152597,
       "color": "#a52a22"
     },
     {
-      "name": "PHP",
-      "size": 144410,
-      "color": "#4F5D95"
-    },
-    {
       "name": "GDScript",
       "size": 61352,
       "color": "#355570"
+    },
+    {
+      "name": "Smarty",
+      "size": 32695,
+      "color": "#f0c040"
     },
     {
       "name": "QML",
