@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "login": "artur-safonov",
   "totals": {
-    "commits": 2370,
+    "commits": 2418,
     "pullRequests": 205,
     "issues": 12,
-    "contributions": 2732,
+    "contributions": 2780,
     "ownRepos": 92,
     "contributedTo": 15,
-    "yearContributions": 2340
+    "yearContributions": 38
   },
   "perYear": {
     "2017": 13,
@@ -20,22 +20,23 @@
     "2023": 96,
     "2024": 77,
     "2025": 104,
-    "2026": 2340
+    "2026": 2350,
+    "2027": 38
   },
   "languages": [
     {
       "name": "HTML",
-      "size": 118091909,
+      "size": 118316424,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "size": 27972634,
+      "size": 28036474,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
-      "size": 14692334,
+      "size": 14716373,
       "color": "#f1e05a"
     },
     {
@@ -50,7 +51,7 @@
     },
     {
       "name": "CSS",
-      "size": 994552,
+      "size": 1012811,
       "color": "#663399"
     },
     {
@@ -84,14 +85,14 @@
       "color": "#4F5D95"
     },
     {
+      "name": "C++",
+      "size": 217452,
+      "color": "#f34b7d"
+    },
+    {
       "name": "Shell",
       "size": 216467,
       "color": "#89e051"
-    },
-    {
-      "name": "C++",
-      "size": 209884,
-      "color": "#f34b7d"
     },
     {
       "name": "Jinja",
